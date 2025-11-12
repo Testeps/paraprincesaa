@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<!-- saved from url=(0054)file:///C:/Users/Usu%C3%A1rio/Desktop/parameuamor.html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensagens de Amor</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+        }
+
+        h1 {
+            color: white;
+            font-size: 28px;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hearts-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .heart-container {
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .heart-container:hover {
+            transform: scale(1.1);
+        }
+
+        .heart-container.clicked {
+            pointer-events: none;
+            opacity: 0.3;
+        }
+
+        .heart {
+            width: 100px;
+            height: 100px;
+            background: #ff1744;
+            position: relative;
+            transform: rotate(-45deg);
+            margin: 20px auto;
+            animation: heartbeat 1.5s ease-in-out infinite;
+            box-shadow: 0 10px 30px rgba(255, 23, 68, 0.4);
+        }
+
+        .heart::before,
+        .heart::after {
+            content: "";
+            width: 100px;
+            height: 100px;
+            background: #ff1744;
+            border-radius: 50%;
+            position: absolute;
+        }
+
+        .heart::before {
+            top: -50px;
+            left: 0;
+        }
+
+        .heart::after {
+            left: 50px;
+            top: 0;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: rotate(-45deg) scale(1); }
+            50% { transform: rotate(-45deg) scale(1.1); }
+        }
+
+        .heart-number {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            z-index: 10;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .message-box {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+            min-height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .message {
+            font-size: 20px;
+            color: #333;
+            line-height: 1.6;
+            font-weight: 500;
+        }
+
+        .final-message {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+            animation: fadeIn 1s ease-in;
+        }
+
+        .final-message h2 {
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+
+        .final-message p {
+            font-size: 20px;
+            line-height: 1.8;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .counter {
+            color: white;
+            font-size: 18px;
+            margin-top: 20px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>💕 Clique nos Corações 💕</h1>
+        
+        <div class="hearts-grid" id="heartsGrid">
+            <div class="heart-container" onclick="clickHeart(1)">
+                <div class="heart"></div>
+                <div class="heart-number">1</div>
+            </div>
+            <div class="heart-container" onclick="clickHeart(2)">
+                <div class="heart"></div>
+                <div class="heart-number">2</div>
+            </div>
+            <div class="heart-container" onclick="clickHeart(3)">
+                <div class="heart"></div>
+                <div class="heart-number">3</div>
+            </div>
+            <div class="heart-container" onclick="clickHeart(4)">
+                <div class="heart"></div>
+                <div class="heart-number">4</div>
+            </div>
+            <div class="heart-container" onclick="clickHeart(5)">
+                <div class="heart"></div>
+                <div class="heart-number">5</div>
+            </div>
+            <div class="heart-container" onclick="clickHeart(6)">
+                <div class="heart"></div>
+                <div class="heart-number">6</div>
+            </div>
+            <div class="heart-container" onclick="clickHeart(7)">
+                <div class="heart"></div>
+                <div class="heart-number">7</div>
+            </div>
+            <div class="heart-container" onclick="clickHeart(8)">
+                <div class="heart"></div>
+                <div class="heart-number">8</div>
+            </div>
+            <div class="heart-container" onclick="clickHeart(9)">
+                <div class="heart"></div>
+                <div class="heart-number">9</div>
+            </div>
+            <div class="heart-container" onclick="clickHeart(10)">
+                <div class="heart"></div>
+                <div class="heart-number">10</div>
+            </div>
+        </div>
+
+        <div class="message-box">
+            <p class="message" id="message">Clique em um coração para ver uma mensagem especial! ❤️</p>
+        </div>
+
+        <div class="counter" id="counter">Corações clicados: 0/10</div>
+    </div>
+
+    <script>
+        const messages = {
+            1: "Você para mim é a mulher mais gostosa desse mundo",
+            2: "Você tem um corpo digno de uma obra de arte",
+            3: "Seu sorriso ilumina todos os meus dias e faz meu coração bater mais forte",
+            4: "Você é a pessoa mais incrível que já conheci, e sou sortudo por ter você",
+            5: "Seus olhos são como estrelas que guiam meu caminho e aquecem minha alma",
+            6: "Cada momento ao seu lado é um presente que eu valorizo profundamente",
+            7: "Você é inteligente, linda e tem um coração maravilhoso que me encanta",
+            8: "Sua risada é a melodia mais bonita que já ouvi na minha vida",
+            9: "Você me completa de uma forma que eu nem sabia que era possível",
+            10: "Você é meu sonho realizado, minha melhor amiga e meu grande amor"
+        };
+
+        let clickedHearts = 0;
+        const clickedSet = new Set();
+
+        function clickHeart(number) {
+            if (clickedSet.has(number)) return;
+
+            clickedSet.add(number);
+            clickedHearts++;
+
+            const heartContainer = event.currentTarget;
+            heartContainer.classList.add('clicked');
+
+            const messageElement = document.getElementById('message');
+            messageElement.textContent = messages[number];
+
+            const counterElement = document.getElementById('counter');
+            counterElement.textContent = `Corações clicados: ${clickedHearts}/10`;
+
+            if (clickedHearts === 10) {
+                setTimeout(showFinalMessage, 1500);
+            }
+        }
+
+        function showFinalMessage() {
+            const container = document.querySelector('.container');
+            container.innerHTML = `
+                <div class="final-message">
+                    <h2>💝 Mensagem Final 💝</h2>
+                    <p>Eu, Marlon, seu futuro marido, sempre irei demonstrar para você o quanto eu te amo até o fim de tudo. Você merece!</p>
+                </div>
+            `;
+        }
+    </script>
+
+</body></html>
